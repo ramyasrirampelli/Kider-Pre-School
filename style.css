@@ -426,13 +426,26 @@ body {
 }
 
 #hero-slider {
+  height: min(70vh, 56vw);
+  min-height: 320px;
+  max-height: 720px;
   position: relative;
-  width: 100%;
-  height: 100vh;
+  overflow: hidden;
 }
 
 #hero-slider input {
   display: none;
+}
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  z-index: 0;
+  background-color: #fff;
 }
 
 .slides {
@@ -450,15 +463,15 @@ body {
 }
 
 .slide {
+  position: relative;
   width: 100%;
   height: 100%;
-  background-size: cover;
-  background-position: center;
   display: flex;
   align-items: center;
+  box-sizing: border-box;
   padding-left: 6vw;
   color: white;
-  position: relative;
+  overflow: hidden;
 }
 
 .s1 {
@@ -466,6 +479,12 @@ body {
 }
 .s2 {
   background-image: url("https://themewagon.github.io/kider/img/carousel-2.jpg");
+}
+
+.text-box {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
 }
 
 .text-box h1 {
@@ -776,9 +795,6 @@ textarea:focus {
     margin-bottom: 18px;
     max-width: 80vw;
   }
-  #hero-slider {
-    height: 80vh;
-  }
 
   .btn {
     padding: 12px 12px;
@@ -930,5 +946,16 @@ textarea:focus {
     transition: none;
     transform: none;
     opacity: 1;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero-img {
+    object-fit: cover;
+    object-position: center center;
+  }
+  #hero-slider {
+    height: 100vh;
+    min-height: 420px;
   }
 }

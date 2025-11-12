@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kider - Preschool Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Momo+Signature&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="navbar">
+        <div class="parent-1">
+          <div class="child-1">
+            <img
+              width="50"
+              height="45"
+              src="https://img.icons8.com/ios-glyphs/30/FF4500/book.png"
+              alt="book"
+            />
+          </div>
+          <div class="child-2">Kider</div>
+        </div>
+        <input type="checkbox" id="mnav" class="menu-toggle" />
+        <label for="mnav" class="menu-btn" aria-label="Menu">☰</label>
+
+        <div class="parent-2">
+          <div class="child-1">
+            <a href="#hero-slider" target="">Home</a>
+          </div>
+          <div class="child-2"><a href="#form">Contact Us</a></div>
+          <div class="child-3"><a href="#classes">Classes</a></div>
+          <div class="child-4"><a href="#facilities">Facilities</a></div>
+          <div class="child-5"><a href="#contactus">About Us</a></div>
+        </div>
+        <div class="parent-3">
+          <a href="#form"
+            ><button>
+              Join Us
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="30"
+                height="20"
+                fill="currentColor"
+                class="bi bi-arrow-right"
+                viewBox="0 0 20 10"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"
+                />
+              </svg></button
+          ></a>
+        </div>
+      </div>
+      <section id="hero-slider">
+        <input type="radio" name="slider" id="slide1" checked />
+        <input type="radio" name="slider" id="slide2" />
+
+        <div class="slides">
+          <div class="slide s1">
+            <div class="text-box">
+              <h1>Make A Brighter Future For Your Child</h1>
+              <p>Give your child the best start with playful learning</p>
+              <div class="buttons">
+                <a href="#"><button class="btn orange">Learn More</button></a>
+                <a href="#classes"
+                  ><button class="btn dark">Our Classes</button></a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="slide s2">
+            <div class="text-box">
+              <h1>Play • Learn • Grow</h1>
+              <p>Fun activities that build creativity and confidence.</p>
+              <div class="buttons">
+                <a class="btn orange">Get Started</a>
+                <a class="btn dark">See Programs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <label for="slide2" class="nav prev prev-s1">❮</label>
+        <label for="slide2" class="nav next next-s1">❯</label>
+
+        <label for="slide1" class="nav prev prev-s2">❮</label>
+        <label for="slide1" class="nav next next-s2">❯</label>
+      </section>
+
+      <div id="facilities">
+        <div class="school-1">
+          <h4>School Facilities</h4>
+          <p>
+            Our school provides a safe, fun, and inspiring environment for every
+            child. From creative classrooms to outdoor play areas, we ensure
+            comfort, care, and joyful learning every day.
+          </p>
+        </div>
+        <div class="school-2">
+          <div class="doll-1">
+            <div class="doll-child-1">
+              <img
+                width="45"
+                height="45"
+                src="https://img.icons8.com/ios-filled/50/FF4500/bus.png"
+                alt="bus"
+              />
+            </div>
+            <div class="doll-child-2">
+              <h3>School Bus</h3>
+              <p>
+                Our safe and comfortable buses ensure every child reaches school
+                and home on time. Each bus is equipped with safety measures and
+                a trained attendant.
+              </p>
+            </div>
+          </div>
+          <div class="doll-2">
+            <div class="doll-child-1">
+              <img
+                width="50"
+                height="50"
+                src="https://img.icons8.com/ios-filled/50/006400/football2--v1.png"
+                alt="football2--v1"
+              />
+            </div>
+            <div class="doll-child-2">
+              <h3>Playground</h3>
+              <p>
+                We believe learning continues beyond classrooms. Our spacious
+                playground encourages teamwork, fitness, and fun through daily
+                sports activities.
+              </p>
+            </div>
+          </div>
+          <div class="doll-3">
+            <div class="doll-child-1">
+              <img
+                width="45"
+                height="45"
+                src="https://img.icons8.com/ios-filled/50/FFD700/home.png"
+                alt="home"
+              />
+            </div>
+            <div class="doll-child-2">
+              <h3>Healthy Canteen</h3>
+              <p>
+                Nutritious and delicious meals are prepared hygienically every
+                day. We focus on building healthy eating habits in all our
+                students.
+              </p>
+            </div>
+          </div>
+          <div class="doll-4">
+            <div class="doll-child-1">
+              <img
+                width="45"
+                height="45"
+                src="https://img.icons8.com/ios-filled/50/00BFFF/training.png"
+                alt="training"
+              />
+            </div>
+            <div class="doll-child-2">
+              <h3>Positive Learning</h3>
+              <p>
+                Our classrooms are designed to inspire creativity, curiosity,
+                and confidence. Teachers encourage students to explore and
+                express themselves freely.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="teacher">
+        <div class="input-2">
+          <img
+            src="https://themewagon.github.io/kider/img/call-to-action.jpg"
+            alt=""
+          />
+        </div>
+        <div class="input-1">
+          <h2>Become A Teacher</h2>
+          <p class="para">
+            Join our passionate community of educators who shape young minds
+            every day. We provide a warm, supportive environment where
+            creativity and care come together to make learning joyful. Start
+            your journey with us and inspire the next generation.
+          </p>
+
+          <button>
+            Get Started Now
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="30"
+              height="20"
+              fill="currentColor"
+              class="bi bi-arrow-right"
+              viewBox="0 0 20 10"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="classes">
+        <div class="school">
+          <h3>School Classes</h3>
+          <p>
+            Our classes are designed to spark creativity and curiosity in every
+            child. From early learning to skill-building activities, we make
+            education fun, engaging, and full of discovery.
+          </p>
+        </div>
+        <div class="school-classes">
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>Art & Drawing</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-2.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>Color Management</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-3.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>Athletic & Dance</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-4.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>Language</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-5.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>Religion & History</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="art">
+              <img
+                src="https://themewagon.github.io/kider/img/classes-6.jpg"
+                alt=""
+              />
+            </div>
+            <div class="art-text">
+              <div class="text-1">
+                <h3>General Knowledge</h3>
+              </div>
+              <div class="text-2">
+                <div class="info-1">
+                  <img
+                    src="https://themewagon.github.io/kider/img/user.jpg"
+                    alt=""
+                  />
+                  <div class="name">
+                    <p class="Jhon">Jhon Doe</p>
+                    <p>Teacher</p>
+                  </div>
+                </div>
+                <div class="info-2">
+                  <p>$99</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="form">
+        <div class="input-1">
+          <h2>Make Appointment</h2>
+          <div class="guardian">
+            <input class="a" type="text" placeholder="Guardian Name" />
+            <input class="b" type="text" placeholder="Guardian Email" />
+          </div>
+          <div class="child">
+            <input class="c" type="text" placeholder="Child Name" />
+            <input class="d" type="text" placeholder="Child Age" />
+          </div>
+          <textarea
+            class="e"
+            name=""
+            id=""
+            rows="5"
+            placeholder="Message"
+          ></textarea>
+          <!-- </div> -->
+          <button>Submit</button>
+        </div>
+        <div class="input-2">
+          <img
+            src="https://themewagon.github.io/kider/img/appointment.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="contactus">
+        <div class="getintouch">
+          <h2>Get In Touch</h2>
+          <div class="street">
+            <img
+              width="26"
+              height="26"
+              src="https://img.icons8.com/material-outlined/24/BFBEBE/marker.png"
+              alt="marker"
+            />
+            <p>123 Street, New York, USA</p>
+          </div>
+          <div class="phone">
+            <img
+              width="26"
+              height="26"
+              src="https://img.icons8.com/material-rounded/24/BFBEBE/phone--v1.png"
+              alt="phone--v1"
+            />
+            <p>+012 345 67890</p>
+          </div>
+          <div class="mail">
+            <img
+              width="26"
+              height="26"
+              src="https://img.icons8.com/material-outlined/24/BFBEBE/mail.png"
+              alt="mail"
+            />
+            <p>info@example.com</p>
+          </div>
+          <div class="youtube">
+            <img
+              width="36"
+              height="36"
+              src="https://img.icons8.com/windows/32/FFFFFF/bird.png"
+              alt="bird"
+            />
+            <img
+              width="36"
+              height="36"
+              src="https://img.icons8.com/material-rounded/24/FFFFFF/facebook-f--v2.png"
+              alt="facebook-f--v2"
+            />
+            <img
+              width="36"
+              height="36"
+              src="https://img.icons8.com/ios-glyphs/30/FFFFFF/youtube-play.png"
+              alt="youtube-play"
+            />
+            <img
+              width="36"
+              height="36"
+              src="https://img.icons8.com/material-outlined/24/FFFFFF/linkedin--v1.png"
+              alt="linkedin--v1"
+            />
+          </div>
+        </div>
+        <div class="links">
+          <h2>Quick Links</h2>
+          <div class="about">
+            <p>> &nbsp;&nbsp;About Us</p>
+            <p>> &nbsp;&nbsp;Contact Us</p>
+            <p>> &nbsp;&nbsp;Our Services</p>
+            <p>> &nbsp;&nbsp;Privacy Policy</p>
+            <p>> &nbsp;&nbsp;Terms & Condition</p>
+          </div>
+        </div>
+        <div class="gallery">
+          <h2>Photo Gallery</h2>
+          <div class="pic-1">
+            <img
+              class="a1"
+              src="https://themewagon.github.io/kider/img/classes-1.jpg"
+              alt=""
+            />
+            <img
+              class="b1"
+              src="https://themewagon.github.io/kider/img/classes-2.jpg"
+              alt=""
+            />
+            <img
+              class="c1"
+              src="https://themewagon.github.io/kider/img/classes-3.jpg"
+              alt=""
+            />
+            <img
+              class="d1"
+              src="https://themewagon.github.io/kider/img/classes-4.jpg"
+              alt=""
+            />
+            <img
+              class="e1"
+              src="https://themewagon.github.io/kider/img/classes-5.jpg"
+              alt=""
+            />
+            <img
+              class="f1"
+              src="https://themewagon.github.io/kider/img/classes-6.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="newsletter">
+          <h2>Newsletter</h2>
+          <p>Stay connected with our latest updates</p>
+          <div class="signup">
+            <input type="text" placeholder="Your email" />
+            <button>SignUp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        const elems = document.querySelectorAll(
+          ".doll-1, .doll-2, .doll-3, .doll-4,.box"
+        );
+
+        const io = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target); // animation only once
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+
+        elems.forEach((el) => {
+          if (
+            el.getBoundingClientRect().top < window.innerHeight &&
+            el.getBoundingClientRect().bottom > 0
+          ) {
+            el.classList.add("show");
+          } else {
+            io.observe(el);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

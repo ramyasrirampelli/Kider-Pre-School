@@ -1,0 +1,934 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(248, 241, 233);
+  margin-bottom: 10px;
+}
+.container {
+  display: flex;
+  width: 93%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: white;
+  gap: 30px;
+}
+
+.navbar {
+  width: 93%;
+  height: auto;
+  background-color: white;
+  color: black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+  gap: 150px;
+}
+#hero-slider,
+#form,
+#classes,
+#facilities,
+#contactus {
+  scroll-margin-top: 100px;
+}
+
+.menu-toggle {
+  display: none;
+}
+.menu-btn {
+  display: none;
+}
+.hamb span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  border-radius: 2px;
+  background: #666;
+  margin: 4px 0;
+}
+.backdrop {
+  display: none;
+}
+
+.parent-1 {
+  width: 5%;
+  display: flex;
+  gap: 10px;
+  justify-content: start;
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+  font-weight: bolder;
+  color: orangered;
+}
+.parent-1 .child-1 img {
+  height: 1.1em;
+  width: auto;
+}
+.parent-2 {
+  width: 35vw;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.parent-2 a {
+  text-decoration-line: none;
+}
+
+.parent-3 button {
+  font-size: 1rem;
+  text-align: center;
+  padding: 6px;
+  background-color: orangered;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+.parent-3 button:active {
+  background-color: gold;
+  transform: scale(1.1);
+}
+
+#facilities {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  text-align: center;
+}
+.school-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center;
+  width: 50vw;
+}
+
+.school-1 p {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.school-1 > h4 {
+  font-family: "Dancing Script", cursive;
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.doll-child-2 h3 {
+  font-family: "Dancing Script", cursive;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.school-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+
+.doll-1,
+.doll-2,
+.doll-3,
+.doll-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.doll-1 > .doll-child-1 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 69, 0, 0.1);
+  transition: all 1s ease;
+}
+
+.doll-1 > .doll-child-2 {
+  background-color: rgba(255, 69, 0, 0.1);
+  transition: all 1s ease;
+}
+
+.doll-2 > .doll-child-1 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 100, 0, 0.08);
+  transition: all 1s ease;
+}
+
+.doll-2 > .doll-child-2 {
+  background-color: rgba(0, 100, 0, 0.08);
+  transition: all 1s ease;
+}
+
+.doll-3 > .doll-child-1 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 215, 0, 0.12);
+  transition: all 1s ease;
+}
+
+.doll-3 > .doll-child-2 {
+  background-color: rgba(255, 215, 0, 0.12);
+  transition: all 1s ease;
+}
+
+.doll-4 > .doll-child-1 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 191, 255, 0.12);
+  transition: all 1s ease;
+}
+
+.doll-4 > .doll-child-2 {
+  background-color: rgba(0, 191, 255, 0.12);
+  transition: all 1s ease;
+}
+.doll-child-2 {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.doll-child-2 > p {
+  text-align: center;
+}
+
+.doll-1:hover > .doll-child-1,
+.doll-1:hover > .doll-child-2 {
+  background-color: orangered;
+  color: white;
+}
+
+.doll-1:hover img {
+  content: url("https://img.icons8.com/ios-filled/50/FFFFFF/bus.png");
+}
+.doll-2:hover > .doll-child-1,
+.doll-2:hover > .doll-child-2 {
+  background-color: rgb(0, 100, 0);
+  color: white;
+}
+.doll-2:hover img {
+  content: url("https://img.icons8.com/ios-filled/50/FFFFFF/football2--v1.png");
+}
+.doll-3:hover > .doll-child-1,
+.doll-3:hover > .doll-child-2 {
+  background-color: rgb(255, 215, 0);
+  color: white;
+}
+.doll-3:hover img {
+  content: url("https://img.icons8.com/ios-filled/50/FFFFFF/home.png");
+}
+.doll-4:hover > .doll-child-1,
+.doll-4:hover > .doll-child-2 {
+  background-color: rgb(0, 191, 255);
+  color: white;
+}
+.doll-4:hover img {
+  content: url("https://img.icons8.com/ios-filled/50/FFFFFF/training.png");
+}
+
+.teacher {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  width: 90%;
+  background-color: rgba(255, 69, 0, 0.1);
+  border-radius: 10px;
+}
+
+.teacher .input-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+.teacher .input-1 > h2 {
+  font-size: 3rem;
+}
+.teacher .input-1 .para {
+  font-size: 1.2rem;
+}
+
+.teacher .input-1 button {
+  font-size: 1rem;
+  padding: 15px;
+  cursor: pointer;
+}
+
+#classes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+#classes > .school {
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.school h3 {
+  font-family: "Dancing Script", cursive;
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.school p {
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+#classes > .school-classes {
+  width: 100%;
+}
+
+.school-classes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.box {
+  transition: all 0.5s ease;
+}
+
+.box > .art {
+  width: 260px;
+  height: 260px;
+  border: 10px solid rgba(255, 69, 0, 0.1);
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.box:hover {
+  transform: translateY(-20px);
+}
+
+.box > .art-text {
+  width: 320px;
+  min-height: 200px;
+  background-color: rgba(255, 69, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 10px;
+  border-radius: 30px;
+  position: relative;
+}
+
+.art > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.text-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-1 h3 {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.5rem;
+}
+
+.text-2 {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.text-2 > .info-1 {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 30px;
+}
+
+.info-1 > img {
+  width: 20%;
+  border-radius: 50%;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: start;
+}
+.Jhon {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.info-2 {
+  padding: 10px;
+  background-color: orangered;
+  color: white;
+  border-radius: 50px;
+}
+
+#hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+#hero-slider input {
+  display: none;
+}
+
+.slides {
+  display: flex;
+  width: 200%;
+  height: 100%;
+  transition: transform 0.8s ease;
+}
+
+#slide1:checked ~ .slides {
+  transform: translateX(0%);
+}
+#slide2:checked ~ .slides {
+  transform: translateX(-50%);
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 6vw;
+  color: white;
+  position: relative;
+}
+
+.s1 {
+  background-image: url("https://themewagon.github.io/kider/img/carousel-1.jpg");
+}
+.s2 {
+  background-image: url("https://themewagon.github.io/kider/img/carousel-2.jpg");
+}
+
+.text-box h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.text-box p {
+  font-size: 1.3rem;
+  margin-bottom: 22px;
+  max-width: 50vw;
+}
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+.btn {
+  padding: 14px 32px;
+  border-radius: 100px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+.orange {
+  background: #ff4500;
+  color: white;
+}
+.dark {
+  background: #06625f;
+  color: white;
+}
+
+.btn:active {
+  background-color: lightcoral;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  cursor: pointer;
+  z-index: 2;
+}
+.prev {
+  left: 20px;
+}
+.next {
+  right: 20px;
+}
+
+#slide1:checked ~ .prev-s1,
+#slide1:checked ~ .next-s1 {
+  display: flex;
+}
+
+#slide2:checked ~ .prev-s2,
+#slide2:checked ~ .next-s2 {
+  display: flex;
+}
+
+#form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  width: 90%;
+  background-color: rgba(255, 69, 0, 0.1);
+  border-radius: 10px;
+}
+.input-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.input-1,
+.input-2 {
+  width: auto;
+  min-width: 0;
+}
+.guardian input,
+.child input,
+.input-1 textarea,
+.input-1 button {
+  width: 100%;
+}
+
+.input-2 {
+  justify-self: end;
+}
+
+.guardian,
+.child {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+textarea {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.guardian > input,
+.child input {
+  border-radius: 5px;
+  padding: 20px;
+  font-size: 1rem;
+  text-align: center;
+  border: none;
+}
+
+.input-1 > h2 {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.input-1 > button {
+  background-color: orangered;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  border: none;
+  cursor: pointer;
+}
+input:focus {
+  outline: 3px solid rgb(240, 204, 137);
+  border: none;
+}
+
+textarea:focus {
+  outline: 3px solid rgb(240, 204, 137);
+  border: none;
+}
+
+.input-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#contactus {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  padding: 50px;
+  background-color: rgb(41, 83, 83);
+  flex-wrap: wrap;
+}
+
+.getintouch,
+.links,
+.gallery,
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+}
+
+.getintouch h2,
+.links h2,
+.gallery h2,
+.newsletter h2 {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.getintouch p,
+.links p,
+.gallery p,
+.newsletter p {
+  color: #bfbebe;
+  font-size: 1rem;
+  font-weight: bolder;
+}
+.street,
+.phone,
+.mail,
+.youtube {
+  display: flex;
+  gap: 10px;
+}
+.youtube img {
+  border: 2px solid white;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+.youtube img:hover {
+  background-color: rgb(244, 96, 42);
+}
+
+.links p {
+  transition: all 0.5s ease;
+}
+
+.links p:hover {
+  color: orange;
+  transform: translateX(5px);
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pic-1 {
+  display: grid;
+  grid-template-areas:
+    "a b c"
+    "d e f";
+  gap: 10px;
+}
+
+.a1,
+.b1,
+.c1,
+.d1,
+.e1,
+.f1 {
+  width: 80px;
+  height: 80px;
+  border: 5px solid white;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+.a1 {
+  grid-area: a;
+}
+.b1 {
+  grid-area: b;
+}
+.c1 {
+  grid-area: c;
+}
+.d1 {
+  grid-area: d;
+}
+.e1 {
+  grid-area: e;
+}
+.f1 {
+  grid-area: f;
+}
+
+.pic-1 img:hover,
+.pic-2 img:hover {
+  transform: scale(1.1);
+}
+
+.newsletter .signup {
+  display: flex;
+  gap: 10px;
+}
+
+.signup input,
+.signup button {
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 1px -2px whitesmoke;
+  cursor: pointer;
+}
+
+.signup button:hover {
+  background-color: rgb(244, 106, 55);
+}
+.signup button:active {
+  border: 2px solid rgb(69, 60, 60);
+}
+
+@media (max-width: 768px) {
+  .text-box h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .text-box p {
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+    max-width: 80vw;
+  }
+  #hero-slider {
+    height: 80vh;
+  }
+
+  .btn {
+    padding: 12px 12px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .navbar {
+    position: sticky;
+    top: 0;
+    height: auto;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+    gap: 2px;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar > .parent-1 {
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navbar .parent-1 {
+    gap: 8px;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .parent-1 .child-1 img {
+    height: 36px;
+  }
+  .menu-btn {
+    display: block;
+    margin-left: auto;
+    font-size: 26px;
+    width: 40px;
+    height: 40px;
+    text-align: end;
+    padding-top: 6px;
+    cursor: pointer;
+  }
+
+  .parent-3 {
+    display: none;
+  }
+
+  .parent-2 {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 8px;
+    text-align: left;
+  }
+  .parent-2 > div {
+    padding: 12px 4px;
+    width: 100%;
+  }
+  .parent-2 > div:last-child {
+    border-bottom: 0;
+  }
+
+  .menu-toggle:checked ~ .parent-2 {
+    display: flex;
+  }
+
+  #form,
+  .teacher {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .input-1,
+  .input-2 {
+    width: 100%;
+  }
+
+  #contactus {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1 1 0;
+  }
+  .gallery {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .pic-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+}
+@keyframes facility {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.doll-1,
+.doll-2,
+.doll-3,
+.doll-4 {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.doll-1.show,
+.doll-2.show,
+.doll-3.show,
+.doll-4.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.doll-1.show {
+  transition-delay: 0.05s;
+}
+.doll-2.show {
+  transition-delay: 0.15s;
+}
+.doll-3.show {
+  transition-delay: 0.25s;
+}
+.doll-4.show {
+  transition-delay: 0.35s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doll-1,
+  .doll-2,
+  .doll-3,
+  .doll-4 {
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}
